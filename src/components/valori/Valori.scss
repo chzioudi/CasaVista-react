@@ -1,0 +1,100 @@
+.sotto-container-valori{
+    margin: 0 0 30px 0;
+    
+    .grid{
+        display: grid;
+       grid-template-columns:1fr 1fr ;
+       gap: 20px;
+       place-items: center;
+         @media screen and (max-width:768px) {
+             grid-template-columns: 1fr;
+         }
+       .sinistra{
+        .container-image{
+            width: 400px;
+            height: 375px;
+            img{
+                width: 100%;
+                height: 100%;
+                border-radius: 5% 50% 0 5px;
+                padding: 10px 0 0 8px ;
+                background-color: chocolate;
+            }
+        }
+       }
+       .destra{
+
+        .titolo{
+            font-size: 15px;
+            font-weight: 700;
+            color:#4efc;
+            opacity: 0.8;
+            margin-bottom: 40px;
+        }
+        .sotto-titolo{
+            font-size: 35px;
+            opacity: 0.8;
+            padding: 10px;
+        }
+        .desc{
+            font-size: 14px;
+            opacity: 0.6;
+            padding-bottom: 10px;
+        }
+        .lista-valori{
+            display: flex;
+            flex-flow: column;
+            gap: 25px;
+             .item{
+                padding: 4px 8px;
+                border-radius: 10px;
+                height: 30px;
+                cursor: pointer;
+                overflow-y: hidden;
+                transition: all .5s ease-in-out;
+                box-shadow:inset 0px 0px 5px 1px rgba(255, 255, 255, 0.413);
+
+                &.active{
+                    height: 110px;
+                }
+                .header{
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    margin-bottom: 15px;
+                    position: relative;
+
+                       &::before{
+                    content: '';
+                    width: 100%;
+                    height: 3px;
+                    bottom: -8px;
+                    left: 0;
+                    position: absolute;
+                    background: linear-gradient(to right, transparent,#4efc,transparent);
+                }
+                
+                 span{
+                font-weight: 600;
+
+                       }
+                       .valore-icon{
+                width: 20px;
+                height: 20px;
+                color: #4efc;
+
+             }
+
+             .descrizione{
+                margin: 10px ;
+                opacity: 0.7;
+             }
+                }
+             
+
+             
+             }
+        }
+       }
+    }
+}
